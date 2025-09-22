@@ -1,0 +1,6 @@
+C:\Users\nadie\source\repos\Testing.Example\Testing.Example\bin\Debug\Testing.Example.dll
+C:\Users\nadie\source\repos\Testing.Example\Testing.Example\bin\Debug\Testing.Example.pdb
+C:\Users\nadie\source\repos\Testing.Example\Testing.Example\obj\Debug\Testing.Example.csproj.AssemblyReference.cache
+C:\Users\nadie\source\repos\Testing.Example\Testing.Example\obj\Debug\Testing.Example.csproj.CoreCompileInputs.cache
+C:\Users\nadie\source\repos\Testing.Example\Testing.Example\obj\Debug\Testing.Example.dll
+C:\Users\nadie\source\repos\Testing.Example\Testing.Example\obj\Debug\Testing.Example.pdb
